@@ -1,2 +1,2 @@
-# jptimizacia-web-prilozheniy
+# optimizacia-web-prilozheniy
 Оптимизация веб приложений
