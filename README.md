@@ -9,6 +9,6 @@
 |  4 |  [4ПР](/practics/prac4.pdf)  | [4ЛР](/laboratorns/laba4.pdf) | [Тема 4](/UP/tema4.pdf) |                                  |
 |  5 |  [5ПР](/practics/prac5.pdf)  | [5ЛР](/laboratorns/laba5.pdf) | [Тема 5](/UP/tema5.pdf) |                                  |
 |  6 |  [6ПР](/practics/prac6.pdf)  | [6ЛР](/laboratorns/laba6.pdf) | [Тема 6](/UP/tema6.pdf) |                                  |
-|  7 | [10ПР](/practics/prac11.png) | [7ЛР](/laboratorns/laba7.pdf) |                         |                                  |
-|  8 | [11ПР](/practics/prac11.png) |                               |                         |                                  |
-
+|  7 |  [7ПР](/practics/prac7.pdf)  | [7ЛР](/laboratorns/laba7.pdf) |                         |                                  |
+| 10 | [10ПР](/practics/prac10.png) |                               |                         |                                  |
+| 11 | [11ПР](/practics/prac11.png) |                               |                         |                                  |
