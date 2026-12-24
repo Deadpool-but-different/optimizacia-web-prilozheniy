@@ -4,9 +4,9 @@
 | № | ПР                            | ЛР                            | УП                      | УП Итог                          |
 |----|------------------------------|-------------------------------|-------------------------|----------------------------------|
 |  1 |  DONE                        | DONE                          | [Тема 1](/UP/tema1.pdf) | [Итоговый отчет](/UP/otchet.pdf) |
-|  2 |  [2ПР](/practics/prac2.pdf)  | DONE                          | [Тема 2](/UP/tema2.pdf) |                                  |
+|  2 |  на бегете                   | DONE                          | [Тема 2](/UP/tema2.pdf) |                                  |
 |  3 |  [3ПР](/practics/prac3.pdf)  | [3ЛР](/laboratorns/laba3.pdf) | [Тема 3](/UP/tema3.pdf) |                                  |
-|  4 |  [4ПР](/practics/prac4.pdf)  | [4ЛР](/laboratorns/laba4.pdf) | [Тема 4](/UP/tema4.pdf) |                                  |
+|  4 |  на бегете                   | [4ЛР](/laboratorns/laba4.pdf) | [Тема 4](/UP/tema4.pdf) |                                  |
 |  5 |  [5ПР](/practics/prac5.pdf)  | [5ЛР](/laboratorns/laba5.pdf) | [Тема 5](/UP/tema5.pdf) |                                  |
 |  6 |                              | [6ЛР](/laboratorns/laba6.pdf) | [Тема 6](/UP/tema6.pdf) |                                  |
 |  7 |                              | [7ЛР](/laboratorns/laba7.pdf) |                         |                                  |
